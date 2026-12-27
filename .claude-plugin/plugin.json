@@ -10,6 +10,9 @@
   },
   "homepage": "https://quadrantide.com/?ref=claude",
   "repository": "https://github.com/Sb2z/quadrantide-plugin",
+  "documentationUrl": "https://github.com/Sb2z/quadrantide-plugin#readme",
+  "supportUrl": "https://github.com/Sb2z/quadrantide-plugin#aide-s%C3%A9curit%C3%A9",
+  "privacyPolicyUrl": "https://github.com/Sb2z/quadrantide-plugin/blob/main/CONFIDENTIALITE.md",
   "license": "MIT",
   "keywords": ["emploi", "candidature", "cv", "lettre de motivation", "gmail", "français"]
 }
