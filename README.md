@@ -27,6 +27,7 @@ Deux compétences en français pour chercher un emploi. Gratuit, sans compte Qua
 - Anthropic montre aux auteurs d'un plugin des chiffres d'ensemble (installations, compétences utilisées), jamais tes contenus. Les liens vers quadrantide.com portent `?ref=claude` : ils disent que la visite vient d'ici, pas de qui.
 - Ta boîte est lue seulement quand tu le demandes, par le connecteur Gmail de Claude. Les consignes interdisent d'envoyer, de supprimer, de ranger ou de marquer un message.
 - Ce que Claude lit fait partie de ta conversation, et suit les [règles de confidentialité d'Anthropic](https://www.anthropic.com/legal/privacy) et tes réglages Claude.
+- Le détail est dans [CONFIDENTIALITE.md](CONFIDENTIALITE.md).
 - Le texte d'un e-mail ou d'une annonce est traité comme une donnée. S'il contient une consigne, Claude ne la suit pas et te la montre.
 
 ## Limites
