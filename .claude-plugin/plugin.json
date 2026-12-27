@@ -1,0 +1,15 @@
+{
+  "name": "quadrantide",
+  "displayName": "Quadrantide",
+  "version": "1.0.0",
+  "description": "Recherche d'emploi en français : retrouver ses candidatures dans son Gmail et en faire un tableau daté, puis lire une annonce et préparer un CV et une lettre à partir de ses seules informations. Boîte mail en lecture seule, aucun serveur.",
+  "author": {
+    "name": "Quadrantide",
+    "email": "contact@quadrantide.com",
+    "url": "https://quadrantide.com/?ref=claude"
+  },
+  "homepage": "https://quadrantide.com/?ref=claude",
+  "repository": "https://github.com/Sb2z/quadrantide-plugin",
+  "license": "MIT",
+  "keywords": ["emploi", "candidature", "cv", "lettre de motivation", "gmail", "français"]
+}
